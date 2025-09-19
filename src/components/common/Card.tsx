@@ -40,7 +40,7 @@ const Card: React.FC<CardProps> = ({ children, className = "", onClick }) => {
         transition={{ duration: 0.4, ease: "easeInOut" }}
       />
 
-      <div className="relative z-10">{children}</div>
+      <div className="relative">{children}</div>
     </motion.div>
   );
 };
